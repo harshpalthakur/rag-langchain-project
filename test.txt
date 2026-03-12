@@ -1,0 +1,48 @@
+Artificial Intelligence (AI)
+
+Artificial Intelligence (AI) refers to the simulation of human
+intelligence in machines that are programmed to think, learn, and make
+decisions. AI systems are designed to perform tasks that normally
+require human intelligence such as understanding language, recognizing
+patterns, solving problems, and making predictions.
+
+Key Components of AI
+
+1.  Machine Learning (ML) – Algorithms that allow computers to learn
+    from data and improve performance over time without being explicitly
+    programmed.
+2.  Deep Learning – A subset of machine learning that uses neural
+    networks with multiple layers to analyze complex data like images,
+    speech, and text.
+3.  Natural Language Processing (NLP) – Enables machines to understand
+    and generate human language.
+4.  Computer Vision – Allows machines to interpret and understand visual
+    information from the world such as images and videos.
+
+Applications of AI
+
+-   Recommendation systems (Netflix, Amazon)
+-   Self-driving cars
+-   Fraud detection in banking
+-   Virtual assistants like Siri, Alexa, and Google Assistant
+-   Medical diagnosis and healthcare analytics
+
+Benefits of AI
+
+-   Automates repetitive tasks
+-   Improves decision making with data
+-   Enhances productivity and efficiency
+-   Enables new technological innovations
+
+Challenges of AI
+
+-   Data privacy concerns
+-   Bias in algorithms
+-   High computational requirements
+-   Ethical and regulatory issues
+
+Future of AI
+
+AI is expected to transform industries such as healthcare, finance,
+transportation, and education. As technology advances, AI systems will
+become more capable, collaborative, and integrated into everyday life.
